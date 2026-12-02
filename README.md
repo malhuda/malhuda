@@ -76,7 +76,7 @@ The vision is to bring together a clean user experience, performance, and a prac
 
 | | Website | Link |
 | :---: | :--- | :--- |
-| 🧑‍💻 | **Malhuda** | [malhuda.com](https://malhuda.com) |
+| 🧑‍💻 | **M Alhuda** | [malhuda.com](https://malhuda.com) |
 | 🌍 | **Anycast ID** | [anycast.id](https://anycast.id) |
 | ⚡ | **DETNET ID** | [detnet.id](https://detnet.id) |
 | 🦊 | **KitsunePanel** | [github.com/kitsunepanel](https://github.com/kitsunepanel) |
