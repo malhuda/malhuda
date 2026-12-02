@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/banner.svg" width="100%" alt="Malhuda — Build. Automate. Connect." />
 
-  # こんにちは、I'm Malhuda 👋
+  # こんにちは、I'm M Alhuda 👋
 
   <img src="assets/typing.svg" width="90%" alt="Building modern web infrastructure, engineering networks, automating, and building KitsunePanel" />
 
