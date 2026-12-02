@@ -20,7 +20,7 @@
 
 ## ⚡ About me
 
-I'm **Malhuda**, interested in the intersection of software development, server infrastructure, and networking. I enjoy building practical tools that make technology simpler to operate, easier to manage, and more reliable.
+I'm **M Alhuda**, interested in the intersection of software development, server infrastructure, and networking. I enjoy building practical tools that make technology simpler to operate, easier to manage, and more reliable.
 
 ```yaml
 profile:
