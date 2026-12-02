@@ -83,12 +83,19 @@ The vision is to bring together a clean user experience, performance, and a prac
 
 <div align="center">
   <a href="https://github.com/malhuda?tab=repositories">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=malhuda&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;title_color=E5484D&amp;icon_color=E5484D" alt="GitHub statistics" />
+    <img
+      src="./assets/stats.svg"
+      alt="GitHub Statistics"
+      height="175"
+    />
   </a>
   <a href="https://github.com/malhuda?tab=repositories">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malhuda&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;title_color=E5484D" alt="Top repository languages" />
+    <img
+      src="./assets/top-langs.svg"
+      alt="Top Repository Languages"
+      height="175"
+    />
   </a>
-
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=malhuda&amp;theme=dark&amp;hide_border=true&amp;ring=E5484D&amp;fire=E5484D" />
     <img width="70%" src="https://streak-stats.demolab.com?user=malhuda&amp;theme=default&amp;hide_border=true&amp;ring=E5484D&amp;fire=E5484D" alt="GitHub contribution streak" />
