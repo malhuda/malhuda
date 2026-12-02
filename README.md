@@ -1,25 +1,181 @@
+<!-- GitHub Profile README · github.com/malhuda/malhuda -->
+<div align="center">
+  <img width="100%" alt="M ALHUDA — Code, Connect, Automate" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:164E63,100:0891B2&amp;height=210&amp;section=header&amp;text=M%20ALHUDA&amp;fontSize=54&amp;fontColor=FFFFFF&amp;fontAlignY=37&amp;desc=CODE%20%2F%20CONNECT%20%2F%20AUTOMATE&amp;descSize=15&amp;descAlignY=62" />
+  <a href="https://github.com/malhuda">
+    <img alt="Network Engineering · DevOps · Linux · Open Source" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=19&amp;duration=3200&amp;pause=900&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Network+Engineering+%26+Infrastructure;DevOps+%26+Linux+Systems;BGP+%7C+IPv6+%7C+DNS+%7C+Automation;Building+for+a+more+connected+Internet" />
+  </a>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/malhuda2) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/malhuda2) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/malhuda) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@malhuda) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/malhuda) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/malhuda31) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@malhuda) 
+  <p><b>Network Engineering · DevOps · Software Development</b></p>
+  <p>Indonesia 🇮🇩 &nbsp;·&nbsp; Open-source enthusiast &nbsp;·&nbsp; Infrastructure explorer</p>
 
-# 💻 Tech Stack:
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Glitch](https://img.shields.io/badge/glitch-%233333FF.svg?style=for-the-badge&logo=glitch&logoColor=white) ![OpenStack](https://img.shields.io/badge/Openstack-%23f01742.svg?style=for-the-badge&logo=openstack&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Code-Igniter](https://img.shields.io/badge/CodeIgniter-%23EF4223.svg?style=for-the-badge&logo=codeIgniter&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=#00DC82) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Affinity Photo](https://img.shields.io/badge/affinityphoto-%237E4DD2.svg?style=for-the-badge&logo=affinity-photo&logoColor=white) ![Affinity Designer](https://img.shields.io/badge/affinity%20desginer-%231B72BE.svg?style=for-the-badge&logo=affinity-designer&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Inkscape](https://img.shields.io/badge/Inkscape-e0e0e0?style=for-the-badge&logo=inkscape&logoColor=080A13) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Dreamweaver](https://img.shields.io/badge/Adobe%20Dreamweaver-FF61F6.svg?style=for-the-badge&logo=Adobe%20Dreamweaver&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Gitpod](https://img.shields.io/badge/gitpod-f06611.svg?style=for-the-badge&logo=gitpod&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Gitea](https://img.shields.io/badge/Gitea-34495E?style=for-the-badge&logo=gitea&logoColor=5D9425) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Puppeteer](https://img.shields.io/badge/Puppeteer-%2340B5A4.svg?style=for-the-badge&logo=Puppeteer&logoSize=auto&logoColor=black) ![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=for-the-badge&logo=Ubisoft&logoColor=black) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white) ![Battle.net](https://img.shields.io/badge/battle.net-%2300AEFF.svg?style=for-the-badge&logo=battle.net&logoColor=white) ![AMD](https://img.shields.io/badge/AMD-%23000000.svg?style=for-the-badge&logo=amd&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![FFmpeg](https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=for-the-badge&labelColor=171717&logoColor=5cb85c) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Wireguard](https://img.shields.io/badge/wireguard-%2388171A.svg?style=for-the-badge&logo=wireguard&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Pi-Hole](https://img.shields.io/badge/pihole-%2396060C.svg?style=for-the-badge&logo=pi-hole&logoColor=white) ![Jellyfin](https://img.shields.io/badge/jellyfin-%23000B25.svg?style=for-the-badge&logo=Jellyfin&logoColor=00A4DC)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=malhuda&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=malhuda&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=malhuda&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=malhuda&theme=default_repocard&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=malhuda&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+  <a href="https://malhuda.com"><img alt="Personal website" src="https://img.shields.io/badge/MALHUDA.COM-0D1117?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=22D3EE" /></a>
+  <a href="https://anycast.id"><img alt="Anycast.ID" src="https://img.shields.io/badge/ANYCAST.ID-164E63?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=FFFFFF" /></a>
+  <a href="https://detnet.id"><img alt="DETNET.ID" src="https://img.shields.io/badge/DETNET.ID-0D1117?style=for-the-badge&amp;logo=serverfault&amp;logoColor=22D3EE" /></a>
+  <br />
+  <a href="https://github.com/malhuda?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/malhuda?label=Followers&amp;style=flat-square&amp;color=0891B2&amp;labelColor=0D1117&amp;logo=github" /></a>
+  <a href="https://github.com/malhuda?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/Explore-Repositories-0891B2?style=flat-square&amp;labelColor=0D1117&amp;logo=github" /></a>
+  <img alt="Profile visits" src="https://komarev.com/ghpvc/?username=malhuda&amp;label=Profile%20views&amp;color=0891b2&amp;style=flat-square" />
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=malhuda&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/malhuda) [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/malhuda) [![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/malhuda) 
+## 01 / About me
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Hi, I'm **M Alhuda**, a technology enthusiast from Indonesia exploring the intersection of software, systems, and Internet infrastructure. I enjoy building practical tools, experimenting with networks, automating repetitive tasks, and sharing what I learn along the way.
+
+```yaml
+profile:
+  name: M Alhuda
+  username: malhuda
+  location: Indonesia
+  interests:
+    - Network engineering & Internet routing
+    - Linux systems & server infrastructure
+    - DevOps, automation & observability
+    - Web development & open-source software
+  philosophy: "Build useful things. Keep systems simple. Stay curious."
+```
+
+## 02 / Digital ecosystem
+
+<table width="100%">
+  <tr>
+    <td width="100%">
+      <h3>01 · MALHUDA.COM</h3>
+      <p><b>Personal knowledge base &amp; technical blog</b></p>
+      <p>Practical notes, tutorials, and experiments covering Linux, MikroTik, IPv4/IPv6, ASN registration, VPNs, virtualization, and server administration.</p>
+      <img alt="Linux" src="https://img.shields.io/badge/Linux-0D1117?style=flat-square&amp;logo=linux&amp;logoColor=FCC624" />
+      <img alt="Networking" src="https://img.shields.io/badge/Networking-164E63?style=flat-square" />
+      <img alt="Technical writing" src="https://img.shields.io/badge/Technical_Writing-0D1117?style=flat-square" />
+      <br /><br />
+      <a href="https://malhuda.com"><img alt="Read the blog" src="https://img.shields.io/badge/Read_the_blog-0891B2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3>02 · ANYCAST.ID</h3>
+      <p><b>Network, DNS, security &amp; DevOps utilities</b></p>
+      <p>A unified toolbox for network engineers, sysadmins, developers, and infrastructure enthusiasts. Explore DNS diagnostics, ASN and BGP lookups, RPKI validation, SSL checks, global network measurements, formatters, and configuration generators.</p>
+      <img alt="DNS" src="https://img.shields.io/badge/DNS-164E63?style=flat-square" />
+      <img alt="BGP" src="https://img.shields.io/badge/BGP-0D1117?style=flat-square" />
+      <img alt="RPKI" src="https://img.shields.io/badge/RPKI-164E63?style=flat-square" />
+      <img alt="DevOps" src="https://img.shields.io/badge/DevOps-0D1117?style=flat-square" />
+      <br /><br />
+      <a href="https://anycast.id"><img alt="Explore Anycast.ID" src="https://img.shields.io/badge/Explore_Anycast.ID-0891B2?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=white" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3>03 · DETNET.ID</h3>
+      <p><b>PT Detroit Network Indonesia · AS135659</b></p>
+      <p>Network infrastructure, global routing, Internet exchange connectivity, dual-stack IP networking, and reliable server infrastructure.</p>
+      <img alt="AS135659" src="https://img.shields.io/badge/ASN-AS135659-0891B2?style=flat-square&amp;labelColor=0D1117" />
+      <img alt="IPv4 and IPv6" src="https://img.shields.io/badge/IP-IPv4%20%2B%20IPv6-164E63?style=flat-square&amp;labelColor=0D1117" />
+      <br /><br />
+      <a href="https://detnet.id"><img alt="Explore network" src="https://img.shields.io/badge/Explore_network-0891B2?style=for-the-badge&amp;logo=serverfault&amp;logoColor=white" /></a>
+      <a href="https://bgp.tools/as/135659"><img alt="BGP.Tools" src="https://img.shields.io/badge/BGP.Tools-0D1117?style=for-the-badge" /></a>
+    </td>
+  </tr>
+</table>
+
+## 03 / Areas of interest
+
+| Domain | Focus |
+| :--- | :--- |
+| **Internet & Networking** | BGP, ASN, IPv4/IPv6, DNS, RPKI, peering, routing, MikroTik, WireGuard |
+| **Systems & Infrastructure** | Linux, Debian, Ubuntu, virtualization, KVM, web servers, hosting |
+| **DevOps & Observability** | Docker, CI/CD, Git, automation, Prometheus, Grafana |
+| **Software Development** | PHP, JavaScript, TypeScript, web applications, APIs, developer tools |
+| **Security & Reliability** | TLS, VPN, DNS security, monitoring, troubleshooting, performance |
+
+## 04 / Technology toolbox
+
+<!-- A curated selection of technologies from the existing profile and technical blog. -->
+### Languages & scripting
+<p>
+  <img alt="Bash, PHP, JavaScript, TypeScript, Java, Kotlin, Dart, HTML, CSS" src="https://skillicons.dev/icons?i=bash,php,js,ts,java,kotlin,dart,html,css&amp;perline=9" />
+</p>
+
+### Web & application development
+<p>
+  <img alt="Laravel, Node.js, Vue, Nuxt, Next.js, Tailwind CSS, Bootstrap, Flutter, WordPress" src="https://skillicons.dev/icons?i=laravel,nodejs,vue,nuxtjs,nextjs,tailwind,bootstrap,flutter,wordpress&amp;perline=9" />
+</p>
+
+### Systems, cloud & DevOps
+<p>
+  <img alt="Linux, Debian, Ubuntu, Docker, Nginx, Cloudflare, Google Cloud, Git, GitHub, GitLab" src="https://skillicons.dev/icons?i=linux,debian,ubuntu,docker,nginx,cloudflare,gcp,git,github,gitlab&amp;perline=10" />
+</p>
+<p>
+  <img alt="OpenStack" src="https://img.shields.io/badge/OpenStack-0D1117?style=flat-square&amp;logo=openstack&amp;logoColor=ED1944" />
+  <img alt="KVM" src="https://img.shields.io/badge/KVM-0D1117?style=flat-square&amp;logo=linux&amp;logoColor=FCC624" />
+  <img alt="Apache" src="https://img.shields.io/badge/Apache-0D1117?style=flat-square&amp;logo=apache&amp;logoColor=D22128" />
+  <img alt="MikroTik" src="https://img.shields.io/badge/MikroTik-0D1117?style=flat-square&amp;logo=mikrotik&amp;logoColor=white" />
+  <img alt="WireGuard" src="https://img.shields.io/badge/WireGuard-0D1117?style=flat-square&amp;logo=wireguard&amp;logoColor=88171A" />
+</p>
+
+### Data & observability
+<p>
+  <img alt="MySQL, SQLite, Redis, Prometheus, Grafana, Postman" src="https://skillicons.dev/icons?i=mysql,sqlite,redis,prometheus,grafana,postman&amp;perline=9" />
+  <img alt="MariaDB" src="https://img.shields.io/badge/MariaDB-0D1117?style=flat-square&amp;logo=mariadb&amp;logoColor=white" />
+</p>
+
+## 05 / Selected repositories
+
+| Repository | Description |
+| :--- | :--- |
+| [**RemIcy**](https://github.com/malhuda/RemIcy) | WordPress theme for anime fansub and fanshare communities. |
+| [**megaableadmin**](https://github.com/malhuda/megaableadmin) | Archived Bootstrap and Angular admin dashboard template. |
+| [**Wordpress-Reader-Android**](https://github.com/malhuda/Wordpress-Reader-Android) | Fork of an Android WordPress reader using a JSON API. |
+| [**megablogging-v5**](https://github.com/malhuda/megablogging-v5) | Fork of the Megablogging v5 PHP project. |
+
+<a href="https://github.com/malhuda?tab=repositories"><img alt="Browse all repositories" src="https://img.shields.io/badge/Browse_all_repositories-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=22D3EE" /></a>
+
+## 06 / GitHub telemetry
+
+<!-- External cards are optional. If a provider is unavailable, remove or self-host its card. -->
+<div align="center">
+  <a href="https://github.com/malhuda">
+    <img height="175" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=malhuda&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=22D3EE&amp;icon_color=22D3EE&amp;text_color=C9D1D9&amp;include_all_commits=true&amp;rank_icon=github" />
+  </a>
+  <a href="https://github.com/malhuda?tab=repositories">
+    <img height="175" alt="Top languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malhuda&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=22D3EE&amp;text_color=C9D1D9" />
+  </a>
+  <br />
+  <a href="https://github.com/malhuda">
+    <img width="76%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=malhuda&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0D1117&amp;ring=22D3EE&amp;fire=22D3EE&amp;currStreakLabel=22D3EE" />
+  </a>
+  <br />
+  <a href="https://github.com/malhuda">
+    <img width="100%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=malhuda&amp;bg_color=0D1117&amp;color=94A3B8&amp;line=22D3EE&amp;point=F1F5F9&amp;area=true&amp;area_color=164E63&amp;hide_border=true&amp;custom_title=Contribution%20Activity" />
+  </a>
+</div>
+
+## 07 / Beyond the code
+
+I believe the best infrastructure is understandable, maintainable, and built to solve real problems. From a line of code to a globally routed prefix, there is always something new to learn.
+
+- Explore how the Internet works, from DNS to BGP.
+- Make everyday infrastructure tasks easier through automation.
+- Share technical knowledge and contribute to the open-source ecosystem.
+
+## 08 / Connect with me
+
+<div align="center">
+  <a href="https://linkedin.com/in/malhuda"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
+  <a href="https://x.com/malhuda31"><img alt="X" src="https://img.shields.io/badge/X-0D1117?style=for-the-badge&amp;logo=x&amp;logoColor=white" /></a>
+  <a href="https://instagram.com/malhuda2"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" /></a>
+  <a href="https://facebook.com/malhuda2"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" /></a>
+  <a href="https://youtube.com/@malhuda"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" /></a>
+  <a href="https://tiktok.com/@malhuda"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-0D1117?style=for-the-badge&amp;logo=tiktok&amp;logoColor=white" /></a>
+  <a href="https://twitch.tv/malhuda"><img alt="Twitch" src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&amp;logo=twitch&amp;logoColor=white" /></a>
+</div>
+
+---
+
+<div align="center">
+  <h3>Build. Connect. Automate. Repeat.</h3>
+  <p><i>Curiosity is the beginning of every great system.</i></p>
+  <p>Made with curiosity in Indonesia 🇮🇩</p>
+  <p><a href="https://malhuda.com">malhuda.com</a> &nbsp;·&nbsp; <a href="https://anycast.id">anycast.id</a> &nbsp;·&nbsp; <a href="https://detnet.id">detnet.id</a></p>
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:164E63,100:0891B2&amp;height=105&amp;section=footer" />
+</div>
