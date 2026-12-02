@@ -1,14 +1,18 @@
 <div align="center">
+  <img src="assets/banner.svg" width="100%" alt="Malhuda — Build. Automate. Connect." />
 
-# こんにちは、I'm Malhuda 👋
+  # こんにちは、I'm Malhuda 👋
 
-**Building for the web. Engineering for infrastructure.**
+  <img src="assets/typing.svg" width="90%" alt="Building modern web infrastructure, engineering networks, automating, and building KitsunePanel" />
 
-`Web Development` · `DevOps` · `Networking` · `Infrastructure`
+  **Building for the web. Engineering for infrastructure.**
 
-[![Website](https://img.shields.io/badge/malhuda.com-18181B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://malhuda.com)
-[![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/malhuda)
-[![Email](https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=minutemailer&logoColor=white)](mailto:malhuda@detnet.id)
+  [![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/malhuda)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://id.linkedin.com/in/malhuda)
+  [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/malhuda2)
+  [![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/malhuda2)
+  [![X](https://img.shields.io/badge/X-18181B?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/malhuda31)
+  [![Email](https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:malhuda@detnet.id)
 
 </div>
 
@@ -75,19 +79,48 @@ The vision is to bring together a clean user experience, performance, and a prac
 | ⚡ | **DETNET ID** | [detnet.id](https://detnet.id) |
 | 🦊 | **KitsunePanel** | [github.com/kitsunepanel](https://github.com/kitsunepanel) |
 
+## 📊 GitHub activity
+
+<div align="center">
+  <a href="https://github.com/malhuda?tab=repositories">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=malhuda&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;title_color=E5484D&amp;icon_color=E5484D" alt="GitHub statistics" />
+  </a>
+  <a href="https://github.com/malhuda?tab=repositories">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malhuda&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;title_color=E5484D" alt="Top repository languages" />
+  </a>
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=malhuda&amp;theme=dark&amp;hide_border=true&amp;ring=E5484D&amp;fire=E5484D" />
+    <img width="70%" src="https://streak-stats.demolab.com?user=malhuda&amp;theme=default&amp;hide_border=true&amp;ring=E5484D&amp;fire=E5484D" alt="GitHub contribution streak" />
+  </picture>
+</div>
+
+## 🐍 Contribution snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/malhuda/malhuda/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/malhuda/malhuda/output/github-snake.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/malhuda/malhuda/output/github-snake.svg" alt="Contribution snake — generated daily by GitHub Actions" />
+  </picture>
+</div>
+
+<!-- Contribution snake appears after the first successful Generate Contribution Snake workflow run. -->
+
 ## 🤝 Let's connect
 
-Interested in web development, infrastructure, networking, or KitsunePanel? Feel free to connect with me on GitHub or reach out by email.
+Interested in web development, infrastructure, networking, or KitsunePanel? Let's exchange ideas and build something useful.
 
 <div align="center">
 
-[![Follow on GitHub](https://img.shields.io/badge/Follow%20%40malhuda-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/malhuda)
-[![Contact](https://img.shields.io/badge/malhuda%40detnet.id-DC2626?style=for-the-badge&logo=minutemailer&logoColor=white)](mailto:malhuda@detnet.id)
-
----
+[![Personal Blog](https://img.shields.io/badge/malhuda.com-18181B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://malhuda.com)
+[![Anycast ID](https://img.shields.io/badge/anycast.id-18181B?style=for-the-badge&logo=cloudflare&logoColor=white)](https://anycast.id)
+[![DETNET ID](https://img.shields.io/badge/detnet.id-18181B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://detnet.id)
+[![Contact](https://img.shields.io/badge/malhuda%40detnet.id-DC2626?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:malhuda@detnet.id)
 
 **Build smarter. Deploy better. Stay curious.**
 
 <sub>From software to infrastructure — always building something.</sub>
 
+<img src="assets/footer.svg" width="100%" alt="Keep building" />
 </div>
